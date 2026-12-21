@@ -8,7 +8,7 @@
   "_comment_site": "account, partition, modules and scratch belong in the site file, see site.example.json",
   "job_prefix":   "myproj",
   "_comment_env": "conda_env is created from environment.yml by scripts/setup_env.py when it does not exist (a name, or a prefix path)",
-  "conda_env":    "immuno_telescope",
+  "conda_env":    "telescope_profiling_pipeline",
   "seed":         123456,
 
   "samples_per_manifest": 4,

@@ -20,7 +20,7 @@ DEFAULTS = {
     # samples). '' = <project>/job_scratch.
     "job_scratch": "",
     "job_prefix": "telescope",
-    "conda_env": "immuno_telescope",
+    "conda_env": "telescope_profiling_pipeline",
     "seed": 123456,
     "samples_per_manifest": 4,
     "s1_cpus": 24, "s1_mem": "64G", "s1_time": "96:00:00",

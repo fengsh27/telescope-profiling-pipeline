@@ -148,7 +148,7 @@ existence check too and refuses a batch when the env is absent.
 Creating takes 10–30 min on a login node (solve, then `pip` compiles
 Telescope's Cython extension and RSeQC's deps; the system `gcc` suffices).
 It is a once-per-user task, not a per-project one: the env name is in the
-config (`conda_env`, default `immuno_telescope`) and all projects share it.
+config (`conda_env`, default `telescope_profiling_pipeline`) and all projects share it.
 
 `environment.yml` pins the versions the cohorts were run with: Python 3.6.10,
 telescope-ngs at commit `4cf1859` (from git), bowtie2 2.5.4, samtools 1.9,
@@ -193,7 +193,7 @@ otherwise.
 ## 2. Decide each sample's Telescope `--stranded_mode`
 
 ```bash
-conda activate immuno_telescope
+conda activate telescope_profiling_pipeline
 python skills/telescope/scripts/check_strandedness.py -j 8               # BAMs: ~20 s each, fine here for a batch
 python skills/telescope/scripts/check_strandedness.py --slurm --submit   # large FASTQ cohorts, as an array
 python skills/telescope/scripts/check_strandedness.py --merge            # after the array finishes

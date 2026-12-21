@@ -138,10 +138,10 @@ cd $PROJ
 python /path/to/telescope-profiling-pipeline/skills/telescope/scripts/setup_env.py --config telescope.config.json
 ```
 
-Creates `immuno_telescope` from `skills/telescope/environment.yml` if it does
+Creates `telescope_profiling_pipeline` from `skills/telescope/environment.yml` if it does
 not exist (10–30 min: conda solve, then pip compiles Telescope's Cython
 extension) and then verifies every tool and module inside it. The output ends
-with `env immuno_telescope is ready`. Rerun with `--check` any time to verify
+with `env telescope_profiling_pipeline is ready`. Rerun with `--check` any time to verify
 without creating. Once per user; all projects share the env.
 
 If you create the env by hand instead, `export CC=gcc CXX=g++` first: some
@@ -174,7 +174,7 @@ BAM cohorts skip this step.
 ```bash
 module load <conda module>        # if your cluster needs one
 source "$(conda info --base)/etc/profile.d/conda.sh"
-conda activate immuno_telescope
+conda activate telescope_profiling_pipeline
 
 python $S/check_strandedness.py --config telescope.config.json -j 8                # BAMs: ~20 s each, run here
 python $S/check_strandedness.py --config telescope.config.json --slurm --submit    # large FASTQ cohorts
@@ -432,7 +432,7 @@ These are enforced by the code; this list exists so nobody edits them away.
 | item | value |
 |------|-------|
 | cluster settings | `~/.config/telescope-pipeline/site.json` |
-| conda env | `immuno_telescope` (Python 3.6.10, telescope-ngs `4cf1859`, bowtie2 2.5.4, samtools 1.9) |
+| conda env | `telescope_profiling_pipeline` (Python 3.6.10, telescope-ngs `4cf1859`, bowtie2 2.5.4, samtools 1.9) |
 | bowtie2 index | `Indexes/gencode.v39_bowtie2/human` (chr1–22, X, Y, M only) |
 | HERV/LINE annotation | `REF/HG38_HERV_LINE_all_families_telescope_ann.gtf` (28,513 loci; 765 on excluded scaffolds are always zero) |
 | strandedness refs | `REF/gencode.v39.annotation.gtf`, `REF/gencode.v39.transcripts.fa` |

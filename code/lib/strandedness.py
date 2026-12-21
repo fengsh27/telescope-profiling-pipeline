@@ -25,7 +25,7 @@ UNCLEAR typically means several libraries with different protocols merged in
 one BAM, or a weakly stranded library. None is the safe Telescope value for it:
 it counts both strands and is never wrong about orientation.
 
-Runs on Python 3.6 (the immuno_telescope env). Also usable as a CLI:
+Runs on Python 3.6 (the telescope_profiling_pipeline env). Also usable as a CLI:
 
     python strandedness.py bam   --bam X.bam --gtf gencode.gtf [--bed genes.bed12]
     python strandedness.py fastq --fq1 R1.fq.gz --fq2 R2.fq.gz --gtf gencode.gtf \

@@ -193,7 +193,7 @@ cp $REPO/skills/telescope/config.example.json telescope.config.json   # then edi
 cp -r $REPO/code $PROJ/code
 git -C $REPO rev-parse --short HEAD > $PROJ/code/SNAPSHOT_OF
 python $S/setup_env.py                      # creates the environment if missing (10-30 min)
-conda activate immuno_telescope
+conda activate telescope_profiling_pipeline
 
 # 1. FASTQ input only: check that the files are complete
 python $S/check_fastq.py --slurm --submit   # when it has finished: check_fastq.py --merge

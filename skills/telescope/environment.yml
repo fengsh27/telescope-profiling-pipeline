@@ -1,5 +1,5 @@
 # Conda environment for the Telescope pipeline (steps 1 and 2 and the QC
-# scripts). Pinned to the versions of the `immuno_telescope` env the cohorts
+# scripts). Pinned to the versions the cohorts so far
 # were run with (see requirements.txt for the full freeze, incl. Jupyter and
 # plotting packages the pipeline itself does not use).
 #
@@ -8,7 +8,7 @@
 # or by hand:
 #
 #   export CC=gcc CXX=g++      # pip would otherwise use a site default such as icc
-#   conda env create -n immuno_telescope -f skills/telescope/environment.yml
+#   conda env create -n telescope_profiling_pipeline -f skills/telescope/environment.yml
 #
 # Telescope (telescope-ngs) is installed from its git commit and compiles a
 # Cython extension on install, so a C compiler must be on PATH (the system
@@ -16,7 +16,7 @@
 # runtime preloaded at run time). Python stays at 3.6: the pinned pysam/
 # cutadapt/numpy builds exist only for py36, and the pipeline code is written
 # for it.
-name: immuno_telescope
+name: telescope_profiling_pipeline
 channels:
   - conda-forge
   - bioconda

@@ -14,7 +14,7 @@ manifests' stranded_mode column.
 To force a value for a sample, add it to qc/strandedness_overrides.tsv
 (sample<TAB>stranded_mode<TAB>reason); overrides win over measured calls.
 
-Runs with the immuno_telescope env's tools (samtools, infer_experiment.py,
+Runs with the telescope_profiling_pipeline env's tools (samtools, infer_experiment.py,
 check_strandedness, kallisto). Keep this file Python 3.6 compatible: array
 workers run under that env's interpreter.
 """

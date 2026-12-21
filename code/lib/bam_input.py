@@ -24,7 +24,7 @@ it wrote nothing:
 
     R1 == R2 > 0,   2*R1 + singletons + other == primary reads kept by -F
 
-Runs on Python 3.6 (the immuno_telescope env).
+Runs on Python 3.6 (the telescope_profiling_pipeline env).
 """
 
 import os

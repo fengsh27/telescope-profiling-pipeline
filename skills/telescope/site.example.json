@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy to ~/.config/telescope-pipeline/site.json (or point TELESCOPE_SITE_CONFIG at it). Never commit your copy. Any config key may go here; the project config overrides it. Leave a key empty if your cluster does not need it.",
+
+  "account":      "",
+  "partition":    "",
+  "_comment_extra": "further sbatch options, e.g. [\"--qos=long\", \"--gres=scratch:1\"]",
+  "sbatch_extra": [],
+
+  "_comment_scratch": "job-private scratch, expanded inside the job, e.g. $TMPDIR; needs 75-230 GB per step-1 job. Empty: <project>/job_scratch",
+  "job_scratch":  "",
+  "_comment_group": "Unix group to submit as (via sg), if scratch or quota follows the group",
+  "submit_group": "",
+
+  "_comment_private": "words that must never be committed, e.g. project names and your partition; used by .githooks/check_private.py",
+  "private_terms": [],
+
+  "conda_module": "",
+  "_comment_mem": "Slurm MaxMemPerCPU (MB) and MaxCPUsPerNode, if your partition enforces them (scontrol show partition); 0 = not enforced",
+  "max_mem_per_cpu_mb": 0,
+  "max_cpus_per_job":   0,
+
+  "_comment_intel": "only for an env whose Telescope extension was built with Intel icc",
+  "intel_module":     "",
+  "intel_cmplr_root": ""
+}

@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//**/*.bam)",
+      "Read(//**/*.bai)",
+      "Read(//**/*.cram)",
+      "Read(//**/*.sam)",
+      "Read(//**/*.fastq)",
+      "Read(//**/*.fastq.gz)",
+      "Read(//**/*.fq)",
+      "Read(//**/*.fq.gz)",
+      "Read(//**/*-TE_counts.tsv)",
+      "Read(//**/*-run_stats.tsv)",
+      "Read(//**/*_bowties2.log)",
+      "Read(//**/*_telescope.FAILED.log)",
+      "Read(//**/*_telescope_summary.tsv)",
+      "Read(./manifests/**)",
+      "Read(./tmp_*/**)",
+      "Read(./output/**)",
+      "Read(./logs/**)",
+      "Read(./qc/**)",
+      "Read(./job_scratch/**)",
+      "Bash(samtools *)",
+      "Bash(zcat *)",
+      "Bash(pigz *)",
+      "Bash(gunzip *)",
+      "Bash(gzip -dc *)",
+      "Bash(bcftools *)",
+      "Bash(bedtools *)"
+    ]
+  }
+}

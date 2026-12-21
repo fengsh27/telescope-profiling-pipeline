@@ -1,0 +1,48 @@
+__pycache__/
+*.pyc
+
+# --- Private settings: account, partition, paths, project names ---------------
+# Only the *.example.json files belong in the repository.
+site.json
+site.*.json
+!site.example.json
+*.config.json
+config.json
+config.*.json
+!config.example.json
+.claude/
+CLAUDE.local.md
+.env
+.env.*
+*.local
+*.local.*
+*token*.txt
+*.pem
+*.key
+
+# --- Project directories created inside a checkout ----------------------------
+/projects/
+/manifests/
+/jobs_step*/
+/qc/
+/output/
+/logs/
+/job_scratch/
+/tmp_*/
+slurm-*.out
+*.err
+.last_submit_step*.txt
+*.ipynb
+
+# --- Sequencing data and results ----------------------------------------------
+*.bam
+*.bai
+*.cram
+*.sam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*-TE_counts.tsv
+*-run_stats.tsv
+*_bowties2.log

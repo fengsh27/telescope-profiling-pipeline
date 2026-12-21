@@ -272,7 +272,7 @@ the stranded mode `None` becomes a missing value.
 | `skills/telescope/templates/` | Slurm job templates |
 | `skills/telescope/SKILL.md` | Instructions for Claude |
 | `skills/telescope/*.example.json` | Example site, project and permission files |
-| `skills/telescope/environment.yml` | Pinned conda environment |
+| `environment.yml` | Pinned conda environment (a link to `skills/telescope/environment.yml`, so the two cannot differ) |
 | `.githooks/` | Check that blocks commits containing private settings |
 | `RUNBOOK.md` | Detailed manual |
 | `requirements.txt` | Package list of the original environment |

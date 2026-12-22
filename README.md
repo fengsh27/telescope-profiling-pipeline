@@ -278,9 +278,20 @@ the stranded mode `None` becomes a missing value.
 | `.githooks/` | Check that blocks commits containing private settings |
 | `RUNBOOK.md` | Detailed manual |
 | `requirements.txt` | Package list of the original environment |
+| `LICENSE` | MIT licence |
 
 Keep new code compatible with Python 3.6, the version in the pinned environment.
 
 ## Credits
 
 Original pipeline code by Rosario Distefano (2022).
+
+## Licence
+
+MIT; see `LICENSE`. Telescope, Bowtie2, samtools and the other tools the
+pipeline runs are separate software under their own licences.
+
+## Version
+
+Releases are tagged `vMAJOR.MINOR.PATCH`. v1.0.0 is the version used for the
+TARGET HERV / LINE-1 Data Descriptor.

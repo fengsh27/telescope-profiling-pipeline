@@ -269,6 +269,8 @@ the stranded mode `None` becomes a missing value.
 |---|---|
 | `code/` | The pipeline that runs inside each job |
 | `skills/telescope/scripts/` | Command-line tools for both ways of running |
+| `merge/` | Merge per-sample counts into cohort matrices and build the TARGET sample table (see `merge/README.md`) |
+| `scripts/` | Analysis and figure scripts of the TARGET Data Descriptor (see `scripts/README.md`) |
 | `skills/telescope/templates/` | Slurm job templates |
 | `skills/telescope/SKILL.md` | Instructions for Claude |
 | `skills/telescope/*.example.json` | Example site, project and permission files |
